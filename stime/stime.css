@@ -1,0 +1,80 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(
+    to left,
+    rgb(231, 231, 231),
+    rgb(108, 63, 108),
+    rgb(231, 231, 231)
+  );
+  background-size: 500%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: ani 15s infinite;
+}
+
+@keyframes ani {
+  to {
+    background-position: 300%;
+  }
+}
+
+.out {
+  width: 500px;
+  height: 500px;
+  background-color: rgb(244, 207, 255);
+  border-radius: 20% 20% 60% 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px,
+    rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+}
+.in {
+  display: flex;
+  font-size: 50px;
+}
+
+.btns {
+  margin-top: 15px;
+}
+
+.start,
+.stop,
+.reset {
+  padding: 15px 30px;
+  margin: 5px;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+.start {
+  background-color: green;
+  border-radius: 3px;
+  color: white;
+}
+.stop {
+  background-color: red;
+  border-radius: 3px;
+  color: white;
+}
+
+.reset {
+  background-color: rgb(255, 255, 77);
+  border-radius: 3px;
+}
+
+.start-active,
+.stop-active {
+  pointer-events: none;
+  opacity: 0.5;
+}
